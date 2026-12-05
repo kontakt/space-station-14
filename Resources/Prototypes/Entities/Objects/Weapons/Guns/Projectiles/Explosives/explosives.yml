@@ -161,7 +161,7 @@
     - state: frag
   - type: EmpOnTrigger
     range: 5
-    energyConsumption: 50000
+    energyConsumption: 500
     disableDuration: 10
   - type: Ammo
     muzzleFlash: null

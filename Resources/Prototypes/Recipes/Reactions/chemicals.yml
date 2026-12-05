@@ -224,7 +224,7 @@
     - !type:Emp
       rangeModifier: 0.2
       maxRange: 6
-      energyConsumption: 12500
+      energyConsumption: 50
       duration: 15
 
 - type: reaction

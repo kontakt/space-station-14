@@ -16,7 +16,7 @@ public sealed partial class XAEEmpInAreaComponent : Component
     /// Energy to be consumed from energy containers.
     /// </summary>
     [DataField]
-    public float EnergyConsumption = 1000000;
+    public float EnergyConsumption = 10000;
 
     /// <summary>
     /// Duration (in seconds) for which devices going to be disabled.

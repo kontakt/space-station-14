@@ -67,7 +67,7 @@ public sealed partial class NinjaSuitComponent : Component
     /// Power consumed from batteries by the EMP
     /// </summary>
     [DataField]
-    public float EmpConsumption = 100000f;
+    public float EmpConsumption = 1000f;
 
     /// <summary>
     /// How long the EMP effects last for

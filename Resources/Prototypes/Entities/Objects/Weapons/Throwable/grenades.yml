@@ -363,7 +363,7 @@
     keysIn:
     - trigger
     range: 5.5
-    energyConsumption: 50000
+    energyConsumption: 500
   - type: DeleteOnTrigger
     keysIn:
     - trigger
