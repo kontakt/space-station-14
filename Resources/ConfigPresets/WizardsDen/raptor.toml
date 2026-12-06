@@ -20,4 +20,4 @@ force_client_hud_version_watermark = true
 motd = ""
 
 [feedback]
-valid_origins = "wizden wizden_master"
+valid_origins = "wizden wizden_master testing"
