@@ -26,7 +26,7 @@ public sealed class PassiveDamageTest : GameTest
             - type: Damageable
             - type: Injurable
             - type: PassiveDamage
-              intervalHaltOnDamageTaken: 5s
+              intervalHaltOnDamageTaken: 1s
               allowedStates:
               - Alive
               damage:
